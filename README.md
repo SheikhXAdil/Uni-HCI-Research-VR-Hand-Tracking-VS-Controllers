@@ -2,6 +2,8 @@
 
 This Human–Computer Interaction course project reconstructs *Cubism* puzzle attempts from public Meta Quest 2 event logs and compares performance with hand tracking and handheld controllers. A structured literature review covers usability and physical exertion. [Original Cubism study](https://doi.org/10.1007/s10055-025-01190-5)
 
+[GitHub repository](https://github.com/bsef23m509/HCI-Research-VR-Hand-Tracking-VS-Controllers)
+
 ## Findings
 
 The analysis retained **643 of 733 logged finishes**. Controllers recorded more placements per minute in both comparisons.
