@@ -15,10 +15,16 @@ The seven-player comparison summarizes observed averages on levels played with b
 
 ## Browse the project
 
-- **Writing.** [Research paper](resources/writing/research-paper.md) · [AI usage report](resources/writing/ai-usage-report.md)
+- **Writing.** [Research paper](resources/writing/research-paper.md)
 - **Data.** [Original event logs](resources/data/cubism-source.zip) · [Cleaned puzzle attempts](resources/data/cubism-attempts.csv)
 - **Analysis.** [Methods and data dictionary](resources/analysis/README.md) · [Jupyter notebook](resources/analysis/cubism-analysis.ipynb) · [Python script](resources/analysis/analyze_cubism.py) · [Event audit](resources/analysis/event-audit.csv)
 - **Literature.** [Study comparison workbook](resources/literature/literature-comparison.xlsx) · [Study metadata and DOIs](resources/literature/study-extraction.tsv) · [Search log](resources/literature/search-log.md) · [BibTeX](resources/literature/references.bib)
+
+## AI use and verification
+
+OpenAI ChatGPT/Codex helped scope the project, find sources, write the analysis script and notebook, and draft and revise the paper, slides, and documentation. The original researchers collected the Cubism logs. Running the Python analysis on their public archive produces the performance results shown here. The usability and exertion findings come from published interviews and experiments. [Full AI usage report](resources/writing/ai-usage-report.md)
+
+AI-assisted development checks traced a logged puzzle through the reconstruction rules and reproduced the output tables and figure from a fresh copy of the data. To check the work yourself, follow the commands below and compare the published claims against the cited studies. [Event reconstruction checks](resources/analysis/README.md#reconstruction-checks)
 
 ## Reproduce the analysis
 
