@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Keep the generated CSV bytes stable when Git checks out the analysis.
+*.csv -text whitespace=cr-at-eol
+*.md whitespace=-blank-at-eol
+
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.png binary
+*.pdf binary
+*.zip binary

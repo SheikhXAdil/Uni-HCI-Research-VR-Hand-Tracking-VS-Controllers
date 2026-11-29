@@ -1,0 +1,14 @@
+check,count
+event_rows,68207
+finish_events,733
+finish_level_mismatch,40
+finish_mixed_mode,48
+finish_without_open,2
+level_open_events,1278
+open_at_end_of_log,15
+open_ended_at_session_boundary,169
+open_superseded_by_level_open,363
+participant_logs,21
+retained_finishes,643
+rows_with_extra_values,15
+same_time_post_finish_placements,643
